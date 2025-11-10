@@ -1,0 +1,3 @@
+<?php
+// Espace admin ici
+?>
